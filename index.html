@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#401b32">
+    <meta name="theme-color" content="#E1EFDE">
     <meta name="description" content="Thiệp mời lễ báo hỷ của Quốc Khánh và Thu Trang lúc 18:00, Chủ nhật, ngày 24/01/2027 tại Claris Palace.">
     <title>Quốc Khánh &amp; Thu Trang | Thiệp báo hỷ</title>
   </head>
@@ -29,28 +29,50 @@
       <div class="cover-sequence" data-cover-sequence>
         <div class="cover-sequence__stage">
           <div class="cover-sequence__doors" data-cover-doors hidden>
+            <svg class="cover-sequence__filter" width="0" height="0" aria-hidden="true">
+              <filter id="cover-mint" color-interpolation-filters="sRGB">
+                <!-- Match the original flat red to Mint Candy and retain the seal shading. -->
+                <feColorMatrix values="
+                  .82 -.70 .12 0 .54573
+                  .82 -.70 .12 0 .60063
+                  .82 -.70 .12 0 .53396
+                    0    0   0 1 0"/>
+              </filter>
+            </svg>
             <div class="cover-sequence__panel cover-sequence__panel--left" aria-hidden="true">
               <img src="%BASE_URL%cover/cover-left.png" width="840" height="1600" fetchpriority="high" alt="">
             </div>
             <div class="cover-sequence__panel cover-sequence__panel--right" aria-hidden="true">
               <img src="%BASE_URL%cover/cover-right.png" width="840" height="1600" fetchpriority="high" alt="">
             </div>
-            <button class="action action--cover cover-sequence__open" type="button">
+            <button class="action cover-sequence__open" type="button">
               Mở thiệp <span aria-hidden="true">↓</span>
             </button>
           </div>
           <section class="cover" aria-labelledby="couple">
             <div class="cover__layout">
-              <div class="cover__copy">
-                <p class="cover__invitation">Trân trọng kính mời bạn đến dự lễ báo hỷ</p>
-                <h1 id="couple" tabindex="-1">Quốc Khánh <span>&amp;</span> Thu Trang</h1>
-                <div class="cover__date">
-                  <time datetime="2027-01-24T18:00:00+07:00">Chủ nhật, 24.01.2027 <span>18:00</span></time>
-                  <p>Tức ngày 17 tháng Chạp năm Bính Ngọ</p>
-                </div>
-                <a class="action action--cover" href="#le-bao-hy">Xem thư mời <span aria-hidden="true">↓</span></a>
+              <p class="cover__invitation">Trân trọng kính mời · Lễ báo hỷ</p>
+              <h1 class="cover__couple" id="couple" tabindex="-1" aria-label="Trần Quốc Khánh và Phan Thị Thu Trang">
+                <span class="cover__person cover__person--groom">
+                  <span class="cover__role">Chú rể</span>
+                  Trần Quốc Khánh
+                </span>
+                <span class="cover__portrait">
+                  <span class="cover__crop">
+                    <img src="./assets/2026-12-09%2023_20_02-Settings.png" width="1708" height="679" alt="">
+                  </span>
+                </span>
+                <span class="cover__person cover__person--bride">
+                  <span class="cover__role">Cô dâu</span>
+                  Phan Thị Thu Trang
+                </span>
+              </h1>
+              <div class="cover__details">
+                <time datetime="2027-01-24T18:00:00+07:00"><span class="cover__weekday">Chủ nhật</span> · 24.01.2027 · 18:00</time>
+                <span class="cover__separator" aria-hidden="true">·</span>
+                <span>Claris Palace, Sảnh Sapphire</span>
               </div>
-              <div class="photo-frame photo-frame--cover" aria-hidden="true"></div>
+              <a class="action cover__action" href="#le-bao-hy">Xem thư mời <span aria-hidden="true">↓</span></a>
             </div>
           </section>
         </div>
