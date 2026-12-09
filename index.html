@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#401b32">
+    <meta name="description" content="Thiệp mời lễ báo hỷ của Quốc Khánh và Thu Trang lúc 18:00, Chủ nhật, ngày 24/01/2027 tại Claris Palace.">
+    <title>Quốc Khánh &amp; Thu Trang | Thiệp báo hỷ</title>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="site-header__mark" href="#dau-trang" aria-label="Quốc Khánh và Thu Trang, về đầu trang">K <span>&amp;</span> T</a>
+      <nav class="site-header__nav" aria-label="Các mục của thiệp">
+        <a href="#le-bao-hy">Lễ báo hỷ</a>
+        <a href="#album">Album</a>
+        <a href="#rsvp">Xác nhận</a>
+      </nav>
+      <button class="site-header__music" type="button" aria-label="Nhạc nền" aria-pressed="false" title="Phát nhạc nền" data-music>
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M9 18V5l12-2v13M9 9l12-2"/>
+          <ellipse cx="6" cy="18" rx="3" ry="2"/>
+          <ellipse cx="18" cy="16" rx="3" ry="2"/>
+        </svg>
+      </button>
+      <span class="site-header__status" role="status" hidden data-music-status></span>
+    </header>
+
+    <main id="dau-trang">
+      <div class="cover-sequence" data-cover-sequence>
+        <div class="cover-sequence__stage">
+          <div class="cover-sequence__doors" data-cover-doors hidden>
+            <div class="cover-sequence__panel cover-sequence__panel--left" aria-hidden="true">
+              <img src="%BASE_URL%cover/cover-left.png" width="840" height="1600" fetchpriority="high" alt="">
+            </div>
+            <div class="cover-sequence__panel cover-sequence__panel--right" aria-hidden="true">
+              <img src="%BASE_URL%cover/cover-right.png" width="840" height="1600" fetchpriority="high" alt="">
+            </div>
+            <button class="action action--cover cover-sequence__open" type="button">
+              Mở thiệp <span aria-hidden="true">↓</span>
+            </button>
+          </div>
+          <section class="cover" aria-labelledby="couple">
+            <div class="cover__layout">
+              <div class="cover__copy">
+                <p class="cover__invitation">Trân trọng kính mời bạn đến dự lễ báo hỷ</p>
+                <h1 id="couple" tabindex="-1">Quốc Khánh <span>&amp;</span> Thu Trang</h1>
+                <div class="cover__date">
+                  <time datetime="2027-01-24T18:00:00+07:00">Chủ nhật, 24.01.2027 <span>18:00</span></time>
+                  <p>Tức ngày 17 tháng Chạp năm Bính Ngọ</p>
+                </div>
+                <a class="action action--cover" href="#le-bao-hy">Xem thư mời <span aria-hidden="true">↓</span></a>
+              </div>
+              <div class="photo-frame photo-frame--cover" aria-hidden="true"></div>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <section class="families section" aria-labelledby="families-title">
+        <h2 class="section__title" id="families-title">Hai gia đình</h2>
+        <blockquote class="families__quote">“Hôn nhân là chuyện cả đời,<br>Yêu người vừa ý, cưới người mình thương.”</blockquote>
+        <div class="families__pair">
+          <article class="families__profile">
+            <div class="photo-frame photo-frame--portrait" aria-hidden="true"></div>
+            <div class="families__details">
+              <p class="families__role">Chú rể</p>
+              <h3>Trần Quốc Khánh</h3>
+              <p><strong>Nhà trai</strong><br>Ông Trần Văn Thu<br>Bà Trần Thị Lan</p>
+              <address>Thôn An Lộc, xã Cư M’gar, tỉnh Đắk Lắk</address>
+            </div>
+          </article>
+          <article class="families__profile">
+            <div class="photo-frame photo-frame--portrait" aria-hidden="true"></div>
+            <div class="families__details">
+              <p class="families__role">Cô dâu</p>
+              <h3>Phan Thị Thu Trang</h3>
+              <p><strong>Nhà gái</strong><br>Ông Phan Văn Hoàng<br>Bà Vũ Thị Phượng</p>
+              <address>Thôn Kim Thành, xã La Hrung, tỉnh Gia Lai</address>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="ceremony" id="le-bao-hy" aria-labelledby="ceremony-title">
+        <div class="section ceremony__layout">
+          <div class="ceremony__details">
+            <h2 class="section__title" id="ceremony-title">Lễ báo hỷ</h2>
+            <p class="ceremony__invitation">Trân trọng kính mời bạn đến chung vui cùng<br>Quốc Khánh &amp; Thu Trang.</p>
+            <time class="ceremony__date" datetime="2027-01-24T18:00:00+07:00">
+              <span>Chủ nhật</span><strong>24</strong><span>01 / 2027</span>
+            </time>
+            <p class="ceremony__time">Vào lúc <strong>18:00</strong><br>Tức ngày 17 tháng Chạp năm Bính Ngọ</p>
+            <div class="ceremony__venue">
+              <h3>Claris Palace</h3>
+              <p>Sảnh Sapphire<br>22 Hiệp Bình, phường Hiệp Bình,<br>TP. Hồ Chí Minh</p>
+              <a class="action" href="https://maps.app.goo.gl/zUkgLCSKhoqi5qja9" target="_blank" rel="noopener">Mở Google Maps <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+          <div class="ceremony__portraits" aria-hidden="true">
+            <div class="photo-frame photo-frame--invitation"></div>
+            <div class="photo-frame photo-frame--invitation photo-frame--featured"></div>
+            <div class="photo-frame photo-frame--invitation"></div>
+          </div>
+        </div>
+        <details class="ceremony__map" data-map>
+          <summary>Xem bản đồ trong thiệp</summary>
+          <iframe title="Bản đồ đến Claris Palace"
+            data-src="https://maps.google.com/maps?q=Claris%20Palace%2C%2022%20Hi%E1%BB%87p%20B%C3%ACnh&amp;output=embed"
+            referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </details>
+      </section>
+
+      <section class="section calendar" aria-labelledby="calendar-title">
+        <h2 class="section__title" id="calendar-title">Tháng 1 năm 2027</h2>
+        <table class="calendar__grid" aria-labelledby="calendar-title">
+          <thead>
+            <tr>
+              <th scope="col" abbr="Thứ hai">T2</th><th scope="col" abbr="Thứ ba">T3</th><th scope="col" abbr="Thứ tư">T4</th><th scope="col" abbr="Thứ năm">T5</th><th scope="col" abbr="Thứ sáu">T6</th><th scope="col" abbr="Thứ bảy">T7</th><th scope="col" abbr="Chủ nhật">CN</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="calendar__outside">28</td><td class="calendar__outside">29</td><td class="calendar__outside">30</td><td class="calendar__outside">31</td><td>1</td><td>2</td><td>3</td></tr>
+            <tr><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td></tr>
+            <tr><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td><td>16</td><td>17</td></tr>
+            <tr><td>18</td><td>19</td><td>20</td><td>21</td><td>22</td><td>23</td><td><time class="calendar__event" datetime="2027-01-24" aria-label="24 tháng 1, ngày lễ báo hỷ">24</time></td></tr>
+            <tr><td>25</td><td>26</td><td>27</td><td>28</td><td>29</td><td>30</td><td>31</td></tr>
+            <tr><td class="calendar__outside">1</td><td class="calendar__outside">2</td><td class="calendar__outside">3</td><td class="calendar__outside">4</td><td class="calendar__outside">5</td><td class="calendar__outside">6</td><td class="calendar__outside">7</td></tr>
+          </tbody>
+        </table>
+        <a class="action action--outline" href="%BASE_URL%le-bao-hy.ics" download>Thêm vào lịch</a>
+      </section>
+
+      <section class="album" id="album" aria-labelledby="album-title">
+        <div class="section">
+          <h2 class="section__title" id="album-title">Album hình cưới</h2>
+          <div class="album__grid" aria-hidden="true">
+            <div class="photo-frame"></div><div class="photo-frame"></div>
+            <div class="photo-frame"></div><div class="photo-frame"></div>
+            <div class="photo-frame"></div><div class="photo-frame"></div>
+            <div class="photo-frame"></div><div class="photo-frame"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section rsvp" id="rsvp" aria-labelledby="rsvp-title">
+        <div class="rsvp__intro">
+          <h2 class="section__title" id="rsvp-title">Mong bạn đến chung vui</h2>
+          <p>Bạn dành ít phút xác nhận để chúng mình chuẩn bị đón tiếp bạn nhé!</p>
+        </div>
+        <form class="rsvp__form" data-rsvp>
+          <p class="rsvp__note" id="rsvp-note">Bản xem thử. Câu trả lời chỉ lưu trên trình duyệt này.</p>
+          <label class="rsvp__field">
+            <span>Họ và tên</span>
+            <input name="guest" type="text" autocomplete="name" maxlength="100" required placeholder="Nhập tên của bạn">
+          </label>
+          <fieldset class="rsvp__choices">
+            <legend>Bạn sẽ tham dự chứ?</legend>
+            <label><input name="attendance" type="radio" value="yes" checked> Có, tôi sẽ tham dự</label>
+            <label><input name="attendance" type="radio" value="no"> Tôi không thể tham dự</label>
+          </fieldset>
+          <label class="rsvp__field" data-party-size>
+            <span>Số người tham dự</span>
+            <select name="guests" required>
+              <option value="1">1 người</option>
+              <option value="2">2 người</option>
+              <option value="3">3 người</option>
+              <option value="4">4 người</option>
+              <option value="5">5 người</option>
+            </select>
+          </label>
+          <button class="action" type="submit" aria-describedby="rsvp-note" disabled>Lưu xác nhận thử</button>
+          <noscript><p class="rsvp__note">Bật JavaScript để lưu xác nhận thử trên trình duyệt.</p></noscript>
+          <p class="rsvp__status" role="status" data-rsvp-status></p>
+        </form>
+      </section>
+
+      <section class="thanks" aria-labelledby="thanks-title">
+        <div class="section thanks__layout">
+          <div class="photo-frame photo-frame--thanks" aria-hidden="true"></div>
+          <div>
+            <h2 class="section__title" id="thanks-title">Cảm ơn bạn!</h2>
+            <p>Sự hiện diện của bạn là niềm vui và vinh hạnh cho gia đình chúng mình.</p>
+            <p class="thanks__signature">Quốc Khánh &amp; Thu Trang</p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">Trần Quốc Khánh &amp; Phan Thị Thu Trang</footer>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

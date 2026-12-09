@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-09T04:07:56Z",
+  "title": "Thiết kế thiệp báo hỷ",
+  "extensions": {
+    "colorMeta": {
+      "plum": {
+        "role": "primary",
+        "displayName": "Màu mận",
+        "tonalRamp": [
+          "oklch(15% 0.066 344.0)",
+          "oklch(26% 0.066 344.0)",
+          "oklch(38% 0.066 344.0)",
+          "oklch(49% 0.066 344.0)",
+          "oklch(61% 0.066 344.0)",
+          "oklch(72% 0.066 344.0)",
+          "oklch(84% 0.066 344.0)",
+          "oklch(95% 0.066 344.0)"
+        ]
+      },
+      "rose": {
+        "role": "secondary",
+        "displayName": "Hồng đào",
+        "tonalRamp": [
+          "oklch(15% 0.038 34.3)",
+          "oklch(26% 0.038 34.3)",
+          "oklch(38% 0.038 34.3)",
+          "oklch(49% 0.038 34.3)",
+          "oklch(61% 0.038 34.3)",
+          "oklch(72% 0.038 34.3)",
+          "oklch(84% 0.038 34.3)",
+          "oklch(95% 0.038 34.3)"
+        ]
+      },
+      "blush": {
+        "role": "secondary",
+        "displayName": "Hồng phấn",
+        "tonalRamp": [
+          "oklch(15% 0.014 28.0)",
+          "oklch(26% 0.014 28.0)",
+          "oklch(38% 0.014 28.0)",
+          "oklch(49% 0.014 28.0)",
+          "oklch(61% 0.014 28.0)",
+          "oklch(72% 0.014 28.0)",
+          "oklch(84% 0.014 28.0)",
+          "oklch(95% 0.014 28.0)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Giấy ngà",
+        "tonalRamp": [
+          "oklch(15% 0.008 61.5)",
+          "oklch(26% 0.008 61.5)",
+          "oklch(38% 0.008 61.5)",
+          "oklch(49% 0.008 61.5)",
+          "oklch(61% 0.008 61.5)",
+          "oklch(72% 0.008 61.5)",
+          "oklch(84% 0.008 61.5)",
+          "oklch(95% 0.008 61.5)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Màu mực",
+        "tonalRamp": [
+          "oklch(15% 0.046 335.1)",
+          "oklch(26% 0.046 335.1)",
+          "oklch(38% 0.046 335.1)",
+          "oklch(49% 0.046 335.1)",
+          "oklch(61% 0.046 335.1)",
+          "oklch(72% 0.046 335.1)",
+          "oklch(84% 0.046 335.1)",
+          "oklch(95% 0.046 335.1)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Màu chữ trầm",
+        "tonalRamp": [
+          "oklch(15% 0.041 343.2)",
+          "oklch(26% 0.041 343.2)",
+          "oklch(38% 0.041 343.2)",
+          "oklch(49% 0.041 343.2)",
+          "oklch(61% 0.041 343.2)",
+          "oklch(72% 0.041 343.2)",
+          "oklch(84% 0.041 343.2)",
+          "oklch(95% 0.041 343.2)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Hồng xám",
+        "tonalRamp": [
+          "oklch(15% 0.051 2.0)",
+          "oklch(26% 0.051 2.0)",
+          "oklch(38% 0.051 2.0)",
+          "oklch(49% 0.051 2.0)",
+          "oklch(61% 0.051 2.0)",
+          "oklch(72% 0.051 2.0)",
+          "oklch(84% 0.051 2.0)",
+          "oklch(95% 0.051 2.0)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Tên trên bìa",
+        "purpose": "Tên cô dâu chú rể trên bìa."
+      },
+      "headline": {
+        "displayName": "Tiêu đề mục",
+        "purpose": "Tiêu đề của các phần chính."
+      },
+      "body": {
+        "displayName": "Chữ nội dung",
+        "purpose": "Thông tin lễ và biểu mẫu."
+      },
+      "action-label": {
+        "displayName": "Nhãn nút",
+        "purpose": "Liên kết thao tác và nút."
+      }
+    },
+    "breakpoints": [
+      {
+        "name": "family-profile",
+        "value": "55rem"
+      },
+      {
+        "name": "stacked-layout",
+        "value": "43rem"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Nút chính",
+      "kind": "button",
+      "refersTo": "action",
+      "description": "Nền mận dùng trên các phần sáng.",
+      "html": "<button type=\"button\" class=\"ds-action\">Lưu xác nhận thử</button>",
+      "css": ".ds-action { display: inline-flex; align-items: center; justify-content: center; gap: .7rem; padding: .68rem 1.1rem; min-height: 2.75rem; background: var(--plum, #401b32); color: var(--paper, #fffaf6); border: 1px solid var(--plum, #401b32); border-radius: .25rem; font: 600 .875rem/1.65 var(--body, \"Be Vietnam Pro\", sans-serif); text-decoration: none; cursor: pointer; box-sizing: border-box; } .ds-action:hover { background: var(--ink, #351e30); text-decoration: underline; } .ds-action:focus-visible { outline: 2px solid var(--plum, #401b32); outline-offset: 4px; }"
+    },
+    {
+      "name": "Nút trên bìa",
+      "kind": "button",
+      "refersTo": "action-cover",
+      "description": "Nền hồng đào trên bìa màu mận.",
+      "html": "<a class=\"ds-action\" href=\"#le-bao-hy\">Xem thư mời <span aria-hidden=\"true\">↓</span></a>",
+      "css": ".ds-action { display: inline-flex; align-items: center; justify-content: center; gap: .7rem; padding: .68rem 1.1rem; min-height: 2.75rem; background: var(--rose, #f1d1c9); color: var(--plum, #401b32); border: 1px solid var(--rose, #f1d1c9); border-radius: .25rem; font: 600 .875rem/1.65 var(--body, \"Be Vietnam Pro\", sans-serif); text-decoration: none; cursor: pointer; box-sizing: border-box; } .ds-action:hover { background: var(--paper, #fffaf6); text-decoration: underline; } .ds-action:focus-visible { outline: 2px solid var(--rose, #f1d1c9); outline-offset: 4px; }"
+    },
+    {
+      "name": "Nút viền",
+      "kind": "button",
+      "refersTo": "action-outline",
+      "description": "Viền mận cho thao tác thêm vào lịch.",
+      "html": "<button type=\"button\" class=\"ds-action\">Thêm vào lịch</button>",
+      "css": ".ds-action { display: inline-flex; align-items: center; justify-content: center; gap: .7rem; padding: .68rem 1.1rem; min-height: 2.75rem; background: transparent; color: var(--plum, #401b32); border: 1px solid var(--plum, #401b32); border-radius: .25rem; font: 600 .875rem/1.65 var(--body, \"Be Vietnam Pro\", sans-serif); text-decoration: none; cursor: pointer; box-sizing: border-box; } .ds-action:hover { background: var(--blush, #f4e7e5); text-decoration: underline; } .ds-action:focus-visible { outline: 2px solid var(--plum, #401b32); outline-offset: 4px; }"
+    },
+    {
+      "name": "Nút nhạc",
+      "kind": "button",
+      "refersTo": "music-toggle",
+      "description": "Nút tròn có trạng thái bật nhạc.",
+      "html": "<button class=\"ds-music\" type=\"button\" aria-label=\"Nhạc nền\" aria-pressed=\"false\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\" width=\"19\" height=\"19\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M9 18V5l12-2v13M9 9l12-2\"/><ellipse cx=\"6\" cy=\"18\" rx=\"3\" ry=\"2\"/><ellipse cx=\"18\" cy=\"16\" rx=\"3\" ry=\"2\"/></svg></button>",
+      "css": ".ds-music { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; color: var(--plum, #401b32); background: var(--paper, #fffaf6); border: 1px solid var(--line, #ad858f); border-radius: 50%; cursor: pointer; } .ds-music:hover { background: var(--blush, #f4e7e5); } .ds-music[aria-pressed=\"true\"] { color: var(--paper, #fffaf6); background: var(--plum, #401b32); } .ds-music:disabled { cursor: wait; } .ds-music:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }"
+    },
+    {
+      "name": "Điều hướng",
+      "kind": "nav",
+      "description": "Ba liên kết đến các mục chính của thiệp.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Các mục của thiệp\"><a href=\"#le-bao-hy\">Lễ báo hỷ</a><a href=\"#album\">Album</a><a href=\"#rsvp\">Xác nhận</a></nav>",
+      "css": ".ds-nav { display: flex; align-items: center; gap: clamp(.625rem, 3.5vw, 2.5rem); color: var(--ink, #351e30); font: clamp(.6875rem, 2.6vw, .875rem)/1.65 var(--body, \"Be Vietnam Pro\", sans-serif); } .ds-nav a { display: flex; align-items: center; min-height: 2.75rem; color: inherit; text-decoration: none; text-underline-offset: .2em; } .ds-nav a:hover { text-decoration: underline; } .ds-nav a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }"
+    },
+    {
+      "name": "Trường xác nhận",
+      "kind": "input",
+      "refersTo": "rsvp-field",
+      "description": "Ô tên và danh sách chọn trên nền giấy.",
+      "html": "<div class=\"ds-fields\"><label>Họ và tên<input type=\"text\" name=\"guest\" autocomplete=\"name\" placeholder=\"Nhập tên của bạn\"></label><label>Số người tham dự<select name=\"guests\"><option>1 người</option><option>2 người</option></select></label></div>",
+      "css": ".ds-fields { display: grid; gap: 1.1rem; color: var(--ink, #351e30); font: 600 1rem/1.65 var(--body, \"Be Vietnam Pro\", sans-serif); } .ds-fields label { display: grid; gap: .35rem; } .ds-fields :is(input, select) { box-sizing: border-box; width: 100%; min-height: 2.75rem; padding: .65rem .75rem; border: 1px solid var(--line, #ad858f); border-radius: .25rem; background: var(--paper, #fffaf6); color: var(--ink, #351e30); font: 400 1rem/1.65 var(--body, \"Be Vietnam Pro\", sans-serif); } .ds-fields input::placeholder { color: var(--muted, #705665); } .ds-fields :is(input, select):focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }"
+    },
+    {
+      "name": "Khung bìa",
+      "kind": "custom",
+      "refersTo": "cover-frame",
+      "description": "Khung vòm trống với viền kép và viền ngoài.",
+      "html": "<div class=\"ds-cover\"><div class=\"ds-cover-frame\" aria-hidden=\"true\"></div></div>",
+      "css": ".ds-cover { display: grid; place-items: center; padding: 1.25rem; background: var(--plum, #401b32); } .ds-cover-frame { box-sizing: border-box; width: min(100%, 28rem); aspect-ratio: 4 / 5; border-radius: 50% 50% 0 0 / 34% 34% 0 0; background: var(--rose, #f1d1c9); border: .375rem double var(--plum, #401b32); outline: 1px solid var(--rose, #f1d1c9); outline-offset: .5rem; }"
+    },
+    {
+      "name": "Ngày lễ trên lịch",
+      "kind": "custom",
+      "refersTo": "calendar-date",
+      "description": "Dấu tròn màu mận làm nổi bật ngày báo hỷ.",
+      "html": "<time class=\"ds-date\" datetime=\"2027-01-24\" aria-label=\"24 tháng 1, ngày lễ báo hỷ\">24</time>",
+      "css": ".ds-date { display: grid; place-items: center; width: 2.15rem; height: 2.15rem; background: var(--plum, #401b32); color: var(--paper, #fffaf6); border-radius: 50%; font: 600 1rem/1.65 var(--body, \"Be Vietnam Pro\", sans-serif); font-variant-numeric: tabular-nums; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Thiệp in màu mận",
+    "overview": "Thiệp gợi chất in letterpress bằng nền màu mận, khoảng trắng rộng và đường viền mảnh. Khung chân dung hồng nhạt để trống. Bản này giữ các phần ở trạng thái tĩnh."
+  }
+}
