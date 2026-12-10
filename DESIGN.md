@@ -97,7 +97,7 @@ Trên bìa, Playfair Display dành cho tên, Raleway cho lời mời, thứ tron
 
 ## Layout
 
-Các phần chính giới hạn ở 72rem và nội dung bìa ở 90rem. Phần giới thiệu hai gia đình giới hạn ở 64rem, đặt ảnh trên thông tin trong hai cột và xếp các hồ sơ thành một cột từ 37rem trở xuống. Phần Lễ Báo Hỷ mở bằng bộ đếm ngược và ảnh minh họa toàn chiều rộng. Khung thông tin và lịch nằm chồng lên chân ảnh. Từ 43rem trở xuống, ngày giờ và địa điểm trên bìa xuống hai dòng, chân dung nằm trên hai tên. Màn hình ngang thấp dùng bố cục ba cột thu gọn. Khung thông tin lễ, xác nhận và lời cảm ơn chuyển thành một cột ở chiều rộng tối đa 43rem, còn album chuyển từ bốn cột xuống hai.
+Các phần chính giới hạn ở 72rem và nội dung bìa ở 90rem. Phần giới thiệu hai gia đình giới hạn ở 64rem, đặt ảnh trên thông tin trong hai cột và xếp các hồ sơ thành một cột từ 37rem trở xuống. Phần Lễ Báo Hỷ mở bằng bộ đếm ngược và ảnh minh họa toàn chiều rộng. Khung thông tin và lịch nằm chồng lên chân ảnh. Từ 43rem trở xuống, ngày giờ và địa điểm trên bìa xuống hai dòng, chân dung nằm trên hai tên. Màn hình ngang thấp dùng bố cục ba cột thu gọn. Khung thông tin lễ, xác nhận và lời cảm ơn chuyển thành một cột ở chiều rộng tối đa 43rem. Album trình bày ảnh dọc trên vòng xoay 3D và dùng lưới ảnh khi JavaScript không chạy.
 
 ## Shapes
 

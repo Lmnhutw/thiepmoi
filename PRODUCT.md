@@ -16,4 +16,4 @@ Khách mời xem thông tin lễ báo hỷ, tìm địa điểm và thử xác n
 
 ## Capabilities and Constraints
 
-Thiệp hiển thị thông tin lễ và chân dung ở bìa. Album và các phần bên dưới có khung ảnh chờ. RSVP chạy thử trên trình duyệt và lưu trên thiết bị đang dùng.
+Thiệp hiển thị thông tin lễ và chân dung ở bìa. Album dùng ảnh minh họa. Khách có thể kéo ngang hoặc dùng phím mũi tên để xoay ảnh. RSVP chạy thử trên trình duyệt và lưu trên thiết bị đang dùng.

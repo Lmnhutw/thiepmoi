@@ -181,48 +181,127 @@
         </details>
       </section>
 
-      <section class="album" id="album" aria-labelledby="album-title">
-        <div class="section">
-          <h2 class="section__title" id="album-title">Album hình cưới</h2>
-          <div class="album__grid" aria-hidden="true">
-            <div class="photo-frame"></div><div class="photo-frame"></div>
-            <div class="photo-frame"></div><div class="photo-frame"></div>
-            <div class="photo-frame"></div><div class="photo-frame"></div>
-            <div class="photo-frame"></div><div class="photo-frame"></div>
+      <section class="album" id="album" aria-labelledby="album-title" data-album>
+        <div class="section album__layout">
+          <h2 class="section__title album__title" id="album-title">Album hình cưới</h2>
+          <div class="album__viewport" role="group" aria-label="Ảnh trong album" data-album-viewport>
+            <div class="album__scene">
+              <ul class="album__slides" id="album-slides" role="list" data-album-slides>
+                <li class="album__slide" data-album-slide>
+                  <img class="album__photo album__photo--couple" src="./assets/2026-12-09%2023_20_02-Settings.png" alt="Cô dâu và chú rể tay trong tay giữa lối đi lát đá" loading="lazy" decoding="async">
+                </li>
+                <li class="album__slide" data-album-slide>
+                  <img class="album__photo album__photo--bride" src="./assets/album-chan-dung.webp" alt="Cô dâu mỉm cười bên bó hoa trắng" loading="lazy" decoding="async">
+                </li>
+                <li class="album__slide" data-album-slide>
+                  <img class="album__photo album__photo--bouquet" src="./assets/album-chi-tiet.webp" alt="Bó hoa cưới với hoa màu kem và đỏ rượu" loading="lazy" decoding="async">
+                </li>
+                <li class="album__slide" data-album-slide>
+                  <img class="album__photo" src="./assets/tiec-bao-hy.webp" alt="Bàn tiệc cưới với hoa trắng và ánh nến" loading="lazy" decoding="async">
+                </li>
+                <li class="album__slide" data-album-slide>
+                  <img class="album__photo album__photo--hands" src="./assets/album-chi-tiet.webp" alt="Cận cảnh đôi tay đang nắm nhau" loading="lazy" decoding="async">
+                </li>
+                <li class="album__slide" data-album-slide>
+                  <img class="album__photo album__photo--groom" src="./assets/album-chan-dung.webp" alt="Chú rể mỉm cười trong bộ vest xanh đậm" loading="lazy" decoding="async">
+                </li>
+              </ul>
+            </div>
           </div>
+          <p class="album__note">Ảnh minh họa</p>
         </div>
       </section>
 
-      <section class="section rsvp" id="rsvp" aria-labelledby="rsvp-title">
-        <div class="rsvp__intro">
-          <h2 class="section__title" id="rsvp-title">Mong bạn đến chung vui</h2>
-          <p>Bạn dành ít phút xác nhận để chúng mình chuẩn bị đón tiếp bạn nhé!</p>
+      <section class="section rsvp" id="rsvp" aria-label="Hồi âm và lời chúc">
+        <div class="rsvp__panel" data-rsvp-panel>
+          <form class="rsvp__form" data-rsvp>
+            <header class="rsvp__intro">
+              <h2 class="rsvp__title">Mong bạn đến chung vui</h2>
+              <p>Cho Quốc Khánh &amp; Thu Trang biết sự góp mặt của bạn nhé!</p>
+            </header>
+            <label class="rsvp__field">
+              <span>Họ và tên của bạn</span>
+              <input name="guest" type="text" autocomplete="name" maxlength="100" required placeholder="Nhập họ tên của bạn">
+            </label>
+            <fieldset class="rsvp__choices">
+              <legend>Bạn sẽ tham dự lễ báo hỷ chứ?</legend>
+              <div class="rsvp__options">
+                <label class="rsvp__option"><input name="attendance" type="radio" value="yes" checked> Có, tôi sẽ tham dự</label>
+                <label class="rsvp__option"><input name="attendance" type="radio" value="no"> Rất tiếc, tôi không thể đến</label>
+              </div>
+            </fieldset>
+            <fieldset class="rsvp__choices" data-party-size>
+              <legend>Bạn sẽ đi cùng ai?</legend>
+              <div class="rsvp__options rsvp__options--party">
+                <label class="rsvp__option rsvp__option--party">
+                  <input name="party" type="radio" value="1" checked>
+                  <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="3"/><path d="M6 20v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2Z"/></svg>
+                  <span>Một mình</span><small>1 khách</small>
+                </label>
+                <label class="rsvp__option rsvp__option--party">
+                  <input name="party" type="radio" value="2">
+                  <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 20 4.8 12.8a4.4 4.4 0 0 1 6.2-6.2l1 1 1-1a4.4 4.4 0 0 1 6.2 6.2Z"/></svg>
+                  <span>Có người đi cùng</span><small>2 khách</small>
+                </label>
+                <label class="rsvp__option rsvp__option--party">
+                  <input name="party" type="radio" value="group">
+                  <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="2.5"/><path d="M7 19v-1a3 3 0 0 1 3-3h4a3 3 0 0 1 3 3v1ZM5 15a3 3 0 0 0-3 3v1m17-4a3 3 0 0 1 3 3v1M6 8a2 2 0 1 0 0 4m12-4a2 2 0 1 1 0 4"/></svg>
+                  <span>Nhóm / Gia đình</span><small>3–5 khách</small>
+                </label>
+              </div>
+              <label class="rsvp__field rsvp__group-size" data-group-size hidden>
+                <span>Số khách, tính cả bạn</span>
+                <select name="guests" required disabled>
+                  <option value="3">3 khách</option>
+                  <option value="4">4 khách</option>
+                  <option value="5">5 khách</option>
+                </select>
+              </label>
+            </fieldset>
+            <button class="action" type="submit" aria-describedby="rsvp-note" disabled>
+              Xác nhận &amp; Tiếp tục
+              <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+            </button>
+            <p class="rsvp__note" id="rsvp-note">Bản xem thử. Hồi âm chỉ lưu trên trình duyệt này.</p>
+            <noscript><p class="rsvp__note">Bật JavaScript để tiếp tục xác nhận tham dự.</p></noscript>
+            <p class="rsvp__status" role="status" data-rsvp-status></p>
+          </form>
+
+          <div class="rsvp__completion" data-rsvp-completion hidden>
+            <header class="rsvp__confirmation">
+              <span class="rsvp__heart" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 20 4.8 12.8a4.4 4.4 0 0 1 6.2-6.2l1 1 1-1a4.4 4.4 0 0 1 6.2 6.2Z"/></svg>
+              </span>
+              <h2 class="rsvp__title" tabindex="-1" data-rsvp-thanks></h2>
+              <p data-rsvp-summary></p>
+              <button class="rsvp__text-button" type="button" data-rsvp-edit>Sửa xác nhận</button>
+            </header>
+
+            <form class="rsvp__form rsvp__composer" data-wish-form>
+              <label class="rsvp__field">
+                <span>Lời chúc của bạn</span>
+                <textarea name="wish" rows="3" maxlength="280" required placeholder="Gửi đôi lời đến Quốc Khánh &amp; Thu Trang…"></textarea>
+              </label>
+              <div class="rsvp__composer-actions">
+                <p class="rsvp__note" data-wish-public-note hidden>Tên và lời chúc sẽ hiện trên thiệp.</p>
+                <button class="action" type="submit">Gửi lời chúc</button>
+              </div>
+              <p class="rsvp__status" role="status" data-wish-status></p>
+            </form>
+          </div>
+
+          <section class="rsvp__wishes" aria-labelledby="wishes-title" data-wish-board hidden>
+            <header class="rsvp__wish-header">
+              <h3 id="wishes-title">Bảng lời chúc</h3>
+              <button class="rsvp__text-button" type="button" data-wish-toggle hidden>Tạm dừng băng lời chúc</button>
+            </header>
+            <p class="rsvp__note" role="status" data-wish-sync hidden></p>
+            <div class="rsvp__marquee" data-wish-marquee>
+              <div class="rsvp__wish-row" data-wish-row="right" hidden></div>
+              <div class="rsvp__wish-row" data-wish-row="left" hidden></div>
+            </div>
+          </section>
         </div>
-        <form class="rsvp__form" data-rsvp>
-          <p class="rsvp__note" id="rsvp-note">Bản xem thử. Câu trả lời chỉ lưu trên trình duyệt này.</p>
-          <label class="rsvp__field">
-            <span>Họ và tên</span>
-            <input name="guest" type="text" autocomplete="name" maxlength="100" required placeholder="Nhập tên của bạn">
-          </label>
-          <fieldset class="rsvp__choices">
-            <legend>Bạn sẽ tham dự chứ?</legend>
-            <label><input name="attendance" type="radio" value="yes" checked> Có, tôi sẽ tham dự</label>
-            <label><input name="attendance" type="radio" value="no"> Tôi không thể tham dự</label>
-          </fieldset>
-          <label class="rsvp__field" data-party-size>
-            <span>Số người tham dự</span>
-            <select name="guests" required>
-              <option value="1">1 người</option>
-              <option value="2">2 người</option>
-              <option value="3">3 người</option>
-              <option value="4">4 người</option>
-              <option value="5">5 người</option>
-            </select>
-          </label>
-          <button class="action" type="submit" aria-describedby="rsvp-note" disabled>Lưu xác nhận thử</button>
-          <noscript><p class="rsvp__note">Bật JavaScript để lưu xác nhận thử trên trình duyệt.</p></noscript>
-          <p class="rsvp__status" role="status" data-rsvp-status></p>
-        </form>
       </section>
 
       <section class="thanks" aria-labelledby="thanks-title">

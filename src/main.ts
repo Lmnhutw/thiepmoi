@@ -13,6 +13,7 @@ import '@fontsource/red-hat-mono/latin-500.css'
 import './styles.css'
 import './cover'
 import './countdown'
+import './album'
 import './rsvp'
 import './music'
 
