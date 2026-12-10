@@ -112,25 +112,66 @@
       </section>
 
       <section class="ceremony" id="le-bao-hy" aria-labelledby="ceremony-title">
-        <div class="section ceremony__layout">
+        <div class="ceremony__countdown" data-countdown hidden>
+          <p class="ceremony__countdown-label" id="countdown-label" data-countdown-label>Chỉ còn</p>
+          <div class="ceremony__countdown-units" role="timer" aria-labelledby="countdown-label" data-countdown-units>
+            <div class="ceremony__unit"><span class="ceremony__number" data-countdown-value></span> Ngày</div>
+            <div class="ceremony__unit"><span class="ceremony__number" data-countdown-value></span> Giờ</div>
+            <div class="ceremony__unit"><span class="ceremony__number" data-countdown-value></span> Phút</div>
+            <div class="ceremony__unit"><span class="ceremony__number" data-countdown-value></span> Giây</div>
+          </div>
+        </div>
+        <div class="ceremony__banner">
+          <img src="./assets/tiec-bao-hy.webp" width="2172" height="724" loading="lazy" decoding="async" alt="">
+        </div>
+        <div class="ceremony__layout">
           <div class="ceremony__details">
-            <h2 class="section__title" id="ceremony-title">Lễ báo hỷ</h2>
-            <p class="ceremony__invitation">Trân trọng kính mời bạn đến chung vui cùng<br>Quốc Khánh &amp; Thu Trang.</p>
-            <time class="ceremony__date" datetime="2027-01-24T18:00:00+07:00">
-              <span>Chủ nhật</span><strong>24</strong><span>01 / 2027</span>
-            </time>
-            <p class="ceremony__time">Vào lúc <strong>18:00</strong><br>Tức ngày 17 tháng Chạp năm Bính Ngọ</p>
+            <h2 class="ceremony__title" id="ceremony-title">Lễ Báo Hỷ</h2>
+            <time class="ceremony__date" datetime="2027-01-24T18:00:00+07:00" data-ceremony-date>Chủ nhật · 24.01.2027 · 18:00</time>
+            <p>Tức 17 tháng Chạp năm Bính Ngọ</p>
             <div class="ceremony__venue">
-              <h3>Claris Palace</h3>
-              <p>Sảnh Sapphire<br>22 Hiệp Bình, phường Hiệp Bình,<br>TP. Hồ Chí Minh</p>
-              <a class="action" href="https://maps.app.goo.gl/zUkgLCSKhoqi5qja9" target="_blank" rel="noopener">Mở Google Maps <span aria-hidden="true">↗</span></a>
+              <h3>Claris Palace — Sảnh Sapphire</h3>
+              <p>22 Hiệp Bình, phường Hiệp Bình, TP. Hồ Chí Minh</p>
+              <p>Có bãi đỗ ô tô và xe máy · Trang phục xanh mint hoặc kem</p>
+              <a class="action ceremony__directions" href="https://maps.app.goo.gl/zUkgLCSKhoqi5qja9" target="_blank" rel="noopener">
+                <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+                  <path d="m21 3-7.5 18-3.2-7.3L3 10.5 21 3ZM10.3 13.7 21 3"/>
+                </svg>
+                Mở Google Maps chỉ đường
+              </a>
             </div>
           </div>
-          <div class="ceremony__portraits" aria-hidden="true">
-            <div class="photo-frame photo-frame--invitation"></div>
-            <div class="photo-frame photo-frame--invitation photo-frame--featured"></div>
-            <div class="photo-frame photo-frame--invitation"></div>
-          </div>
+          <section class="calendar" aria-labelledby="calendar-title">
+            <header class="calendar__header">
+              <h3 class="calendar__title" id="calendar-title">Tháng 1 · 2027</h3>
+              <time class="calendar__date" datetime="2027-01-24">24.01</time>
+            </header>
+            <table class="calendar__grid" aria-labelledby="calendar-title">
+              <thead>
+                <tr>
+                  <th scope="col" abbr="Thứ hai">T2</th><th scope="col" abbr="Thứ ba">T3</th><th scope="col" abbr="Thứ tư">T4</th><th scope="col" abbr="Thứ năm">T5</th><th scope="col" abbr="Thứ sáu">T6</th><th scope="col" abbr="Thứ bảy">T7</th><th scope="col" abbr="Chủ nhật">CN</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td class="calendar__outside">28</td><td class="calendar__outside">29</td><td class="calendar__outside">30</td><td class="calendar__outside">31</td><td>1</td><td>2</td><td>3</td></tr>
+                <tr><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td></tr>
+                <tr><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td><td>16</td><td>17</td></tr>
+                <tr>
+                  <td>18</td><td>19</td><td>20</td><td>21</td><td>22</td><td>23</td>
+                  <td>
+                    <time class="calendar__event" datetime="2027-01-24" aria-label="24 tháng 1, ngày lễ báo hỷ">
+                      <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3">
+                        <path d="M12 21s-9-6.3-9-12a4.5 4.5 0 0 1 9-2 4.5 4.5 0 0 1 9 2c0 5.7-9 12-9 12Z"/>
+                      </svg>
+                      24
+                    </time>
+                  </td>
+                </tr>
+                <tr><td>25</td><td>26</td><td>27</td><td>28</td><td>29</td><td>30</td><td>31</td></tr>
+              </tbody>
+            </table>
+            <a class="calendar__download" href="%BASE_URL%le-bao-hy.ics" download>Thêm vào lịch</a>
+          </section>
         </div>
         <details class="ceremony__map" data-map>
           <summary>Xem bản đồ trong thiệp</summary>
@@ -138,26 +179,6 @@
             data-src="https://maps.google.com/maps?q=Claris%20Palace%2C%2022%20Hi%E1%BB%87p%20B%C3%ACnh&amp;output=embed"
             referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
         </details>
-      </section>
-
-      <section class="section calendar" aria-labelledby="calendar-title">
-        <h2 class="section__title" id="calendar-title">Tháng 1 năm 2027</h2>
-        <table class="calendar__grid" aria-labelledby="calendar-title">
-          <thead>
-            <tr>
-              <th scope="col" abbr="Thứ hai">T2</th><th scope="col" abbr="Thứ ba">T3</th><th scope="col" abbr="Thứ tư">T4</th><th scope="col" abbr="Thứ năm">T5</th><th scope="col" abbr="Thứ sáu">T6</th><th scope="col" abbr="Thứ bảy">T7</th><th scope="col" abbr="Chủ nhật">CN</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><td class="calendar__outside">28</td><td class="calendar__outside">29</td><td class="calendar__outside">30</td><td class="calendar__outside">31</td><td>1</td><td>2</td><td>3</td></tr>
-            <tr><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td></tr>
-            <tr><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td><td>16</td><td>17</td></tr>
-            <tr><td>18</td><td>19</td><td>20</td><td>21</td><td>22</td><td>23</td><td><time class="calendar__event" datetime="2027-01-24" aria-label="24 tháng 1, ngày lễ báo hỷ">24</time></td></tr>
-            <tr><td>25</td><td>26</td><td>27</td><td>28</td><td>29</td><td>30</td><td>31</td></tr>
-            <tr><td class="calendar__outside">1</td><td class="calendar__outside">2</td><td class="calendar__outside">3</td><td class="calendar__outside">4</td><td class="calendar__outside">5</td><td class="calendar__outside">6</td><td class="calendar__outside">7</td></tr>
-          </tbody>
-        </table>
-        <a class="action action--outline" href="%BASE_URL%le-bao-hy.ics" download>Thêm vào lịch</a>
       </section>
 
       <section class="album" id="album" aria-labelledby="album-title">

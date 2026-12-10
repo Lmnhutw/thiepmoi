@@ -12,6 +12,7 @@ import '@fontsource/raleway/vietnamese-600.css'
 import '@fontsource/red-hat-mono/latin-500.css'
 import './styles.css'
 import './cover'
+import './countdown'
 import './rsvp'
 import './music'
 
